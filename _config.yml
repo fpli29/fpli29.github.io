@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Fu-Peng Li"
 title_separator          : "-"
 name                     : &name "Fu-Peng Li"
-description              : &description "Nuclear Physics and AI for Science"
+description              : &description "Theoretical nuclear physics and AI for Science"
 url                      : https://fpli29.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : ""
 repository               : "fpli29/fpli29.github.io"
@@ -83,7 +83,7 @@ author:
   name             : "Fu-Peng Li"
   avatar           : "lfp.jpg"
   bio              : "Postdoctoral Researcher | Nuclear Physics & AI for Science"
-  location         : "China / Japan"
+  location         :
   employer         : "Fudan University & RIKEN iTHEMS"
   #pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   #googlescholar    : # "http://yourfullgooglescholarurl.com"
@@ -97,6 +97,7 @@ author:
   facebook         :
   foursquare       :
   github           : "fpli29"
+  inspirehep       : "https://inspirehep.net/authors/2182375"
   google_plus      :
   keybase          :
   instagram        :
