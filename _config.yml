@@ -6,11 +6,11 @@
 # `jekyll serve`. If you change this file, please restart the server process.
 
 # Site Settings
-locale                   : "China"
-title                    : "Fu-Peng Li / PhD student"
+locale                   : "en-US"
+title                    : "Fu-Peng Li"
 title_separator          : "-"
 name                     : &name "Fu-Peng Li"
-description              : &description "personal description"
+description              : &description "Nuclear Physics and AI for Science"
 url                      : https://fpli29.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : ""
 repository               : "fpli29/fpli29.github.io"
@@ -82,9 +82,9 @@ analytics:
 author:
   name             : "Fu-Peng Li"
   avatar           : "lfp.jpg"
-  bio              : "passion"
-  location         : "China, Wuhan"
-  employer         :
+  bio              : "Postdoctoral Researcher | Nuclear Physics & AI for Science"
+  location         : "China / Japan"
+  employer         : "Fudan University & RIKEN iTHEMS"
   #pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   #googlescholar    : # "http://yourfullgooglescholarurl.com"
   email            :
@@ -103,7 +103,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         :
-  orcid            : "http://orcid.org/0000-0003-0234-2277"
+  orcid            : "https://orcid.org/0000-0003-0234-2277"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
