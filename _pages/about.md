@@ -1,34 +1,59 @@
+
 ---
 permalink: /
-title: "About me"
-excerpt: "About me"
+title: "About Me"
+excerpt: "About Me"
 author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am currently a joint-postdoc at [Fudan University](https://www.fudan.edu.cn) and [RIKEN-iTHEMS](https://ithems.riken.jp/en) and my main research interests are in the application of machine learning to inverse problems in nuclear physic. For more personal information check out my [CV](https://leefp29.github.io/cv)!The following is a brief introduction to my field of study, and I apologise for any errors or omissions that may be inevitable.
+I am currently a joint postdoctoral researcher at
+[Fudan University](https://www.fudan.edu.cn/)
+and [RIKEN iTHEMS](https://ithems.riken.jp/en).
 
-Machine Learning&Deep Learning&Nuclear Physics
-======
-1. Machine Learning as a subset of Artificial Intelligence has been successfully used in a wide range of research fields. For more explanation about it check out the [wiki](https://en.wikipedia.org/wiki/Machine_learning).
-2. Nuclear physics, a fundamental discipline in physics, focuses on the microstructure as well as the fundamental properties of matter.In recent years, there has been an increasing sophistication of research that combines methodological applications of machine learning with nuclear physics.
-3. For paper related to this field you can refer to [this website](https://iml-wg.github.io/HEPML-LivingReview/).
-![](/images/MLDL.png)
+My research focuses on theoretical nuclear physics,
+relativistic heavy-ion collisions, and AI for Science.
+I am particularly interested in developing physics-informed
+machine learning methods to address inverse problems
+and explore the properties of strongly interacting matter.
 
+## Research Interests
 
-Heavy-ion collisions
-======
-1. The heavy ion collision is an experiment in which two atomic nuclei are accelerated to near the speed of light to collide. The products of the final state are observed by detectors and physically analysed so that certain important physical information about the initial state and the reaction process can be deduced. Examples include the nuclear structure of the initial state, the equation of state in the high density region, and the jet quenching.
-2. At present, the world's major high-energy heavy ion accelerators are the [RHIC](https://www.bnl.gov/rhic/) in the United States, the [LHC](https://home.cern/science/accelerators/large-hadron-collider) in Europe and the [HIAF](https://english.imp.cas.cn/research/facilities/HIAF/) in China (soon to be completed).
-3. For those interested in HICs, check out [this review](https://www.annualreviews.org/doi/10.1146/annurev-nucl-101917-020852).
-![](/images/HIC.jpg)
-Posted by [Chun Shen](https://u.osu.edu/vishnu/author/shen-201-2/).
+- **QCD Matter and Phase Structure**
+  - QCD equation of state
+  - QCD phase transitions
+  - Fluctuations and correlations
 
-Quantum Chromodynamics(QCD)
-======
-1. QCD is a canonical theory describing the strong interaction of partons, which is a fundamental component of the Standard Model of particle physics.
-2. Current approaches to QCD are mainly divided into perturbative QCD (effective theory at high energy scales) and non-perturbative QCD (first-principles calculations at low energy scales).
-3. Milestones in the development of QCD can be viewed in the relevant literature by clicking on [this link](https://journals.aps.org/collections/50-years-QCD).
+- **Relativistic Heavy-Ion Collisions**
+  - Jet quenching and parton energy loss
+  - Hadronic transport and nuclear matter
+  - Nuclear structure and correlations
 
+- **AI for Science**
+  - Inverse problems in nuclear physics
+  - Physics-informed neural networks
+  - Maximum entropy methods
+  - Scientific machine learning
+
+- **Real-Time Quantum Dynamics**
+  - Schwinger-Keldysh formalism
+  - Real-time correlation functions
+
+## Research Funding
+
+- China Postdoctoral Science Foundation,
+  General Program (78th Batch),
+  Grant No. 2025M783370.
+
+## Academic Profiles
+
+- [INSPIRE-HEP](https://inspirehep.net/authors/2182375)
+- [ORCID](https://orcid.org/0000-0003-0234-2277)
+- [ResearchGate](https://www.researchgate.net/profile/Fupeng-Li-5)
+- [GitHub](https://github.com/fpli29)
+
+For more information, please see my
+[Curriculum Vitae](/cv/) and
+[Publications](/publications/).
